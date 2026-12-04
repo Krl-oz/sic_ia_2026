@@ -3,7 +3,7 @@
 Identificación de mascotas extraviadas comparando la foto de un avistamiento con un catálogo
 de mascotas perdidas.
 
-**Equipo:** Felipe Paimilla, Bastian Vega, Abraham Zapata.
+**Equipo:** Felipe Paimilla, Bastian Vega, Abraham Zapata, Carlos Concha, Debora Caceres, Carolina Pino.
 
 ## Enlaces
 
