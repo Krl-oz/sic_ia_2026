@@ -11,6 +11,7 @@ de mascotas perdidas.
 |---|---|
 | Repositorio | https://github.com/Krl-oz/petradar |
 | Prototipo | Web local: `python webapp.py` → http://localhost:7860 (instrucciones en el README del repositorio) |
+| Presentación final | [presentacion_final.pptx](presentacion_final.pptx) |
 | Informe final | Se agrega en esta carpeta antes del 10 de diciembre |
 
 El repositorio incluye el código, los modelos entrenados, las fotos del catálogo y de
